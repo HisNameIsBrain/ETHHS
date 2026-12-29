@@ -1,4 +1,4 @@
-import { money, type Service } from "@/convex/serviceTypes";
+import { money, type Service } from "@/components/serviceTypes";
 export default function ServiceStatistics({
   services,
 }: {

@@ -13,7 +13,7 @@ import {
   type Service,
   type ServiceInput,
   type View,
-} from "@/convex/serviceTypes";
+} from "@/components/serviceTypes";
 export default function ServiceDashboard() {
   const { isAuthenticated, isLoading } = useConvexAuth();
   const services = useQuery(api.services.list, isAuthenticated ? {} : "skip");

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { emptyService, type ServiceInput } from "@/convex/serviceTypes";
+import { emptyService, type ServiceInput } from "@/components/serviceTypes";
 export default function ServiceForm({
   initial,
   onSave,

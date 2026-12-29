@@ -9,7 +9,7 @@
  */
 
 import type * as reservations from "../reservations.js";
-import type * as serviceTypes from "../serviceTypes.js";
+import type * as serviceTypes from "../../components/serviceTypes.js";
 import type * as services from "../services.js";
 
 import type {

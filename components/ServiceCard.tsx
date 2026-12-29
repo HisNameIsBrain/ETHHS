@@ -1,5 +1,5 @@
 import { Pencil, RotateCcw } from "lucide-react";
-import { money, type Service } from "@/convex/serviceTypes";
+import { money, type Service } from "@/components/serviceTypes";
 export default function ServiceCard({
   service: s,
   onEdit,
