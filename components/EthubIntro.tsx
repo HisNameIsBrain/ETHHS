@@ -44,25 +44,17 @@ export default function EthubIntro({ children }: EthubIntroProps) {
             opacity: fadeOut ? 0 : 1,
           }}
         >
-          {/* ETHUB introduction video */}
-          <video
-            src="/ethub-intro.mp4"
-            autoPlay
-            muted
-            playsInline
-            preload="auto"
-            onEnded={() => setFadeOut(true)}
-            onError={() => setFadeOut(true)}
-            onTimeUpdate={(event) => {
-              const video = event.currentTarget;
-
-              if (Number.isFinite(video.duration) && video.duration > 0) {
-                setProgress((video.currentTime / video.duration) * 100);
-              }
-            }}
-            className="w-[280px] max-w-[75vw] object-contain bg-black sm:w-[340px]"
-          />
-
+          {/* ETHUB introduction */}
+       <video
+         src="/ethub-intro.mp4"
+         autoPlay
+         muted
+         playsInline
+         controls={false}
+         preload="auto"
+         disablePictureInPicture
+         className="pointer-events-none w-[280px] object-contain md:w-[340px]"
+        />
           {/* ETECHHUB HOST STAND */}
           <h1 className="mt-4 px-4 text-center text-lg font-bold tracking-[0.25em] text-white sm:text-2xl">
             ETH HostStand
